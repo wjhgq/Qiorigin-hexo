@@ -1,0 +1,44 @@
+<script src="https://lf-cdn.coze.cn/obj/unpkg/flow-platform/chat-app-sdk/1.2.0-beta.3/libs/cn/index.js"></script>
+<script>
+    new CozeWebSDK.WebChatClient({
+      config: {
+        bot_id: '7610715706615185454',
+      },
+      auth: {
+        type: 'token',
+        token: 'pat_8ukJvwB2DHQB2XMiLCx3zZtP1koFuy2gQvAADhxCp9BBLf6TQq9tvhnZDtMTz5c3',
+        onRefreshToken: function () {
+          return 'pat_8ukJvwB2DHQB2XMiLCx3zZtP1koFuy2gQvAADhxCp9BBLf6TQq9tvhnZDtMTz5c3';
+        }
+      },
+      componentProps: {
+        title: '漆源工艺顾问'
+      }
+    });
+</script>
+
+<!-- Scroll Reveal Observer -->
+<script>
+(function() {
+  var observer = new IntersectionObserver(function(entries) {
+    entries.forEach(function(entry) {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('is-visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+
+  function observeElements() {
+    document.querySelectorAll('.scroll-reveal').forEach(function(el) {
+      observer.observe(el);
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', observeElements);
+  } else {
+    observeElements();
+  }
+})();
+</script>

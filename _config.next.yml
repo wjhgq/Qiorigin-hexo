@@ -1,0 +1,29 @@
+ # 1. 开启自定义样式文件，用来读取你的大漆配色
+custom_file_path:
+  head: source/_data/head.njk
+  header: source/_data/header.njk
+  style: source/_data/styles.styl
+  variable: source/_data/variables.styl
+  bodyEnd: source/_data/body-end.njk
+# 2. 修改全站字体为宋体，体现东方美学
+font:
+  enable: true
+  global:
+    external: true
+    family: "Noto Serif SC,Songti SC, STSong, serif"
+
+# 3. 网站标签页小图标 (Favicon)
+favicon:
+  small: /images/favicon.png
+  medium: /images/favicon.png
+  apple_touch_icon: /images/favicon.png
+  safari_pinned_tab: /images/favicon.png
+
+# 4. 网站主 Logo (显示在网站左上角/顶部)
+custom_logo: /images/logo.png
+
+# 5. 侧边栏品牌头像/Logo (品牌展示效果更好)
+avatar:
+  url: /images/logo.png
+  rounded: true
+  rotated: false
